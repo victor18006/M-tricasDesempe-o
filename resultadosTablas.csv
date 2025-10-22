@@ -1,0 +1,62 @@
+TABLA 1: EVALUACIÓN PARA LA CLASE A
+ID_Dato,Clase_Verdadera,Clase_Prediccion,Evaluacion_Clase_A
+1,A,A,TP
+2,A,B,FN
+3,A,C,FN
+4,A,A,TP
+5,A,A,TP
+6,B,B,TN
+7,B,B,TN
+8,B,B,TN
+9,B,C,TN
+10,B,B,TN
+11,C,A,FP
+12,C,B,TN
+13,C,A,FP
+14,C,A,FP
+15,C,A,FP
+16,C,C,TN
+17,B,C,TN
+Sum TP=3,Sum TN=8,Sum FP=4,Sum FN=2
+
+TABLA 2: EVALUACIÓN PARA LA CLASE B
+ID_Dato,Clase_Verdadera,Clase_Prediccion,Evaluacion_Clase_B
+1,A,A,TN
+2,A,B,FP
+3,A,C,TN
+4,A,A,TN
+5,A,A,TN
+6,B,B,TP
+7,B,B,TP
+8,B,B,TP
+9,B,C,FN
+10,B,B,TP
+11,C,A,TN
+12,C,B,FP
+13,C,A,TN
+14,C,A,TN
+15,C,A,TN
+16,C,C,TN
+17,B,C,FN
+Sum TP=4,Sum TN=9,Sum FP=2,Sum FN=2
+
+TABLA 3: EVALUACIÓN PARA LA CLASE C
+ID_Dato,Clase_Verdadera,Clase_Prediccion,Evaluacion_Clase_C
+1,A,A,TN
+2,A,B,TN
+3,A,C,FP
+4,A,A,TN
+5,A,A,TN
+6,B,B,TN
+7,B,B,TN
+8,B,B,TN
+9,B,C,FP
+10,B,B,TN
+11,C,A,FN
+12,C,B,FN
+13,C,A,FN
+14,C,A,FN
+15,C,A,FN
+16,C,C,TP
+17,B,C,FP
+Sum TP=1,Sum TN=8,Sum FP=3,Sum FN=5
